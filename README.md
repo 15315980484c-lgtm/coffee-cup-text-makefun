@@ -1,5 +1,6 @@
 # What an Empty Coffee Cup Would Text You
 
+[![make.fun · u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/15315980484c-lgtm/coffee-cup-text-makefun/rank.svg)](https://make.fun/competitions/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![reward](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/15315980484c-lgtm/coffee-cup-text-makefun/reward.svg)](https://make.fun/competitions/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 
